@@ -1,14 +1,14 @@
 ## Desktop File Generator
 
-![Build](https://github.com/xyproto/gendesk/workflows/Build/badge.svg) [![Go Report Card](https://goreportcard.com/badge/github.com/xyproto/gendesk)](https://goreportcard.com/report/github.com/xyproto/gendesk)
+![Build](https://github.com/xyproto/gendesk/workflows/Build/badge.svg)
+
+[![Packaging status](https://repology.org/badge/vertical-allrepos/gendesk.svg)](https://repology.org/project/gendesk/versions)
 
 Generates `.desktop` files and downloads `.png` icons based on command line arguments.
 
 See `gendesk --help` or the man page for more info.
 
 Pull requests are welcome.
-
-[![Packaging status](https://repology.org/badge/vertical-allrepos/gendesk.svg)](https://repology.org/project/gendesk/versions)
 
 ## Changes from 1.0.14 to 1.0.15
 
